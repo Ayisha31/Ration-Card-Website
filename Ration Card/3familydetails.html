@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+
+/* ===== CONTAINER ===== */
+.container{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+
+/* ===== STEPPER ===== */
+.stepper{
+    position:relative;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.stepper::before{
+    content:'';
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    height:4px;
+    background:#E5E7EB;
+    transform:translateY(-50%);
+    z-index:1;
+}
+
+.stepper-progress{
+    position:absolute;
+    top:50%;
+    left:0;
+    width:65%;
+    height:4px;
+    background:#3F4586;
+    transform:translateY(-50%);
+    z-index:2;
+}
+
+.step{
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#3F4586;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    z-index:3;
+}
+
+.step.inactive{
+    background:#E5E7EB;
+    color:#374151;
+}
+
+/* ===== TITLE ===== */
+h2{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.subtitle{
+    font-size:13px;
+    color:#64748B;
+    margin-bottom:25px;
+}
+
+/* ===== FORM ===== */
+.form-group{
+    margin-bottom:16px;
+}
+
+label{
+    display:block;
+    font-size:14px;
+    font-weight:500;
+    margin-bottom:6px;
+}
+
+select,input{
+    width:100%;
+    padding:12px 14px;
+    border-radius:6px;
+    border:1px solid #CBD5E1;
+    background:#F9FCFF;
+    font-size:14px;
+}
+
+/* ===== ADD MEMBER BUTTON ===== */
+.add-btn{
+    background:#3F4586;
+    color:#fff;
+    border:none;
+    padding:8px 18px;
+    border-radius:6px;
+    font-size:13px;
+    cursor:pointer;
+    float:right;
+}
+
+/* ===== TABLE ===== */
+.table-card{
+    background:#F9FCFF;
+    border:1px solid #E5E7EB;
+    border-radius:6px;
+    margin-top:40px;
+    overflow:hidden;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#F1F5F9;
+}
+
+th,td{
+    text-align:left;
+    padding:14px 16px;
+    font-size:13px;
+}
+
+tbody tr{
+    border-top:1px solid #E5E7EB;
+}
+
+tbody td{
+    color:#1E40AF;
+}
+
+/* ===== FOOTER BUTTONS ===== */
+.footer-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.btn{
+    padding:8px 18px;
+    border-radius:6px;
+    font-size:13px;
+    border:none;
+    cursor:pointer;
+}
+
+.btn-prev{
+    background:#E5E7EB;
+}
+
+.btn-next{
+    background:#3F4586;
+    color:#fff;
+}
+
+
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+<div class="container">
+
+    <!-- STEPPER -->
+    <div class="stepper">
+        <div class="stepper-progress"></div>
+
+        <div class="step">1</div>
+        <div class="step">2</div>
+        <div class="step inactive">3</div>
+        <div class="step inactive">4</div>
+    </div>
+
+    <!-- CONTENT -->
+    <h2>Family Details</h2>
+    <p class="subtitle">
+        Please provide details of all family members to be included in the ration card.
+    </p>
+
+    <h4 style="margin-bottom:12px;">Add Family Member</h4>
+
+    <div class="form-group">
+        <select>
+            <option>Select Relationship</option>
+            <option>Spouse</option>
+            <option>Child</option>
+            <option>Parent</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <input type="text" placeholder="Age">
+    </div>
+
+    <div class="form-group">
+        <input type="text" placeholder="Aadhaar Number">
+    </div>
+
+    <button class="add-btn">Add Member</button>
+
+    <!-- TABLE -->
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Relationship</th>
+                    <th>Age</th>
+                    <th>Aadhaar Number</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Spouse</td>
+                    <td>32</td>
+                    <td>XXXX-XXXX-1234</td>
+                </tr>
+                <tr>
+                    <td>Child</td>
+                    <td>10</td>
+                    <td>XXXX-XXXX-5678</td>
+                </tr>
+                <tr>
+                    <td>Child</td>
+                    <td>5</td>
+                    <td>XXXX-XXXX-9012</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="footer-buttons">
+        <button class="btn btn-prev" onclick="location.href='2address.html'">Previous</button>
+        <button class="btn btn-next" onclick="location.href='4uploaddoc.html'">Next</button>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

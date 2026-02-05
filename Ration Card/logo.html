@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

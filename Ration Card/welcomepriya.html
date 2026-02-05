@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Citizen Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#E8EDF2;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffffff;
+    padding:15px 40px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:19px;
+    font-weight:500;
+    color:#373C7D;
+}
+
+.login-btn{
+    background:#373C7D;
+    color:#fff;
+    border:none;
+    padding:8px 18px;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+/* TOP BAR (WELCOME + BUTTON) */
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.top-bar h2{
+    font-size:23px;
+    font-weight:600;
+}
+
+.apply-top-btn{
+    background:#d40404;
+    color:#f2ebeb;
+    border:none;
+    padding:8px 18px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight: bold;
+}
+
+/* ===== CARDS ===== */
+.card{
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.15);
+    margin-bottom:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    overflow:hidden;
+}
+
+.card-content{
+    padding:20px;
+    width:55%;
+}
+
+.card-content h3{
+    font-size:17px;
+    margin-bottom:8px;
+}
+
+.card-content p{
+    font-size:15px;
+    color:#444;
+    margin-bottom:12px;
+}
+
+.card-content button{
+    padding:7px 16px;
+    border-radius:5px;
+    border:none;
+    background:#2f3e91;
+    color:#fff;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.card-img{
+    width:45%;
+    height:140px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#f3e1c7;
+}
+
+.card-img img{
+    max-height:110px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#373C7D;
+    padding:30px 20px;
+    text-align:center;
+    color:#fff;
+    margin-top:40px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-bottom:12px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#fff;
+    font-size:17px;
+}
+
+.footer-text{
+    font-size:16px;
+    opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+    </div>
+
+    <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- WELCOME + NEXT PAGE BUTTON -->
+    <div class="top-bar">
+        <h2>Welcome, Priya Sharma</h2>
+        <button class="apply-top-btn" onclick="location.href='Applicatdetails.html'">Next Page</button>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>Apply for New Ration Card</h3>
+            <p>Start your application for a new ration card.</p>
+            <button onclick="location.href='newUReg.html'">Apply Now</button>
+        </div>
+        <div class="card-img">
+            <img src="Depth 6, Frame 2.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>View/Edit Application</h3>
+            <p>Review or modify your existing application details.</p>
+            <button onclick="location.href='editapplic.html'">View/Edit</button>
+        </div>
+        <div class="card-img">
+            <img src="Depth 6, Frame 3.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>Upload Documents</h3>
+            <p>Upload required documents (PDF, JPG).</p>
+            <button onclick="location.href='4uploaddoc.html'">Upload</button>
+        </div>
+        <div class="card-img">
+            <img src="Depth 6, Frame 4.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>Check Application Status</h3>
+            <p>Track your application progress.</p>
+            <button onclick="location.href='track.html'">Check Status</button>
+        </div>
+        <div class="card-img">
+            <img src="Depth 6, Frame 5.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>Download Ration Card Documents</h3>
+            <p>Download your approved ration card. Keep a digital copy.</p>
+            <button onclick="location.href='downldration.html'">Download</button>
+        </div>
+        <div class="card-img">
+            <img src="Depth 6, Frame 6.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>Profile</h3>
+            <p>Manage your personal information and settings.</p>
+            <button onclick="location.href='urprofile.html'">Manage Profile</button>
+        </div>
+        <div class="card-img">
+            <img src="Depth 6, Frame 7.jpg">
+        </div>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+    </div>
+    <p class="footer-text">© 2024 Ration Card Services</p>
+</footer>
+
+</body>
+</html>

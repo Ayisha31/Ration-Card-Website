@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+
+/* Top Title */
+.page-title{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+/* Main Card */
+.card{
+    background:#fff;
+    border-radius:10px;
+    padding:40px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Header Section */
+.header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.header h2{
+    font-size:26px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.header p{
+    color:#555;
+}
+
+/* Content Layout */
+.content{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+/* Left Section */
+.details{
+    flex:1;
+}
+
+.section-title{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.details p{
+    margin-bottom:8px;
+    font-size:15px;
+}
+
+.details span{
+    color:#2f5ea8;
+    font-weight:500;
+}
+
+/* Right Image */
+.image-box{
+    flex:1;
+    text-align:center;
+}
+
+.image-box img{
+    width:100%;
+    max-width:380px;
+    border-radius:6px;
+}
+
+/* Next Steps */
+.next-steps{
+    margin-top:30px;
+}
+
+.next-steps ul{
+    list-style:none;
+    margin-top:12px;
+}
+
+.next-steps li{
+    margin-bottom:10px;
+    font-size:15px;
+}
+
+.next-steps input{
+    margin-right:10px;
+}
+
+/* Note */
+.note{
+    margin-top:15px;
+    font-size:15px;
+    color:#2f5ea8;
+}
+
+/* Buttons */
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:30px;
+}
+
+.btn{
+    padding:10px 18px;
+    border-radius:6px;
+    font-weight:600;
+    border:none;
+    cursor:pointer;
+}
+
+.primary{
+    background:#2f5ea8;
+    color:#fff;
+}
+
+.secondary{
+    background:#fff;
+    border:1px solid #cfd8dc;
+}
+
+.home-link{
+    color:#000;
+    font-weight:500;
+    text-decoration:none;
+}
+
+.btn:hover{
+    opacity:0.9;
+}
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+
+<h1 class="page-title">Acknowledgment</h1>
+
+<div class="card">
+
+    <div class="header">
+        <h2>Application Submitted Successfully</h2>
+        <p>Your ration card application has been received successfully.</p>
+    </div>
+
+    <div class="content">
+
+        <div class="details">
+            <div class="section-title">Application Details</div>
+            <p>Application Number: <span>RC2025XXX</span></p>
+            <p>Applicant Name: <span>Sarah Johnson</span></p>
+            <p>Application Type: <span>New Ration Card</span></p>
+            <p>Submission Date: <span>15/07/2024</span></p>
+            <p>Current Status: <span>Under Verification</span></p>
+
+            <div class="next-steps">
+                <div class="section-title">Next Steps</div>
+                <ul>
+                    <li><input type="checkbox">Your application will be verified by the concerned authority.</li>
+                    <li><input type="checkbox">Field verification may be conducted if required.</li>
+                    <li><input type="checkbox">You will be notified once the status is updated.</li>
+                </ul>
+            </div>
+
+            <div class="note">
+                Please keep your Application Number for future reference.
+            </div>
+        </div>
+
+        <div class="image-box">
+            <img src="girl.png" alt="Applicant Illustration">
+        </div>
+
+    </div>
+
+    <div class="buttons">
+        <button class="btn primary" onclick="location.href='trackapplstatus.html'">View Application Status</button>
+        <button class="btn secondary" onclick="location.href='downldration.html'">Download Acknowledgment (PDF)</button>
+        <a href="home.html" class="home-link" >Go to Home</a>
+    </div>
+
+</div><br><br>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+
+/* ===== CONTAINER ===== */
+.container{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+
+/* ===== STEPPER ===== */
+.stepper{
+    position:relative;
+    display_toggle:flex;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.stepper::before{
+    content:'';
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    height:4px;
+    background:#E5E7EB;
+    transform:translateY(-50%);
+    z-index:1;
+}
+
+.stepper-progress{
+    position:absolute;
+    top:50%;
+    left:0;
+    width:95%;
+    height:4px;
+    background:#3F4586;
+    transform:translateY(-50%);
+    z-index:2;
+}
+
+.step{
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:#3F4586;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    z-index:3;
+}
+
+/* ===== TITLE ===== */
+h2{
+    font-size:23px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.subtitle{
+    font-size:16px;
+    color:#64748B;
+    margin-bottom:18px;
+}
+
+.section-title{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+/* ===== DOCUMENT LIST ===== */
+.doc-card{
+    background:#F9FCFF;
+    border:1px solid #D1D5DB;
+    border-radius:6px;
+    padding:14px 16px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:14px;
+    box-shadow:0 2px 4px rgba(0,0,0,0.15);
+}
+
+.doc-left{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+}
+
+.doc-icon{
+    width:36px;
+    height:36px;
+    background:#E5E7EB;
+    border-radius:6px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:17px;
+}
+
+.doc-text h4{
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:2px;
+}
+
+.doc-text p{
+    font-size:14px;
+    color:#2563EB;
+}
+
+/* ===== UPLOAD BUTTON ===== */
+.upload-btn{
+    background:#E5E7EB;
+    border:none;
+    padding:6px 14px;
+    border-radius:6px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+/* ===== FOOTER BUTTONS ===== */
+.footer-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+}
+
+.btn{
+    padding:8px 18px;
+    border-radius:6px;
+    font-size:18px;
+    border:none;
+    cursor:pointer;
+}
+
+.btn-prev{
+    background:#E5E7EB;
+}
+
+.btn-submit{
+    background:#3F4586;
+    color:#fff;
+}
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- STEPPER -->
+    <div class="stepper">
+        <div class="stepper-progress"></div>
+
+        <div class="step">1</div>
+        <div class="step">2</div>
+        <div class="step">3</div>
+        <div class="step">4</div>
+    </div>
+
+    <!-- CONTENT -->
+    <h2>Upload Documents</h2>
+    <p class="subtitle">
+        Please upload the following documents to complete your application.
+        Ensure all documents are clear and legible.
+    </p>
+
+    <div class="section-title">Required Documents</div>
+
+    <!-- DOCUMENT ITEMS -->
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div class="doc-text">
+                <h4>Aadhaar Card</h4>
+                <p>Upload a clear copy of your Aadhaar card.</p>
+            </div>
+        </div>
+        <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div class="doc-text">
+                <h4>Address Proof</h4>
+                <p>Upload any document as proof of your current address.</p>
+            </div>
+        </div>
+        <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div class="doc-text">
+                <h4>Income Certificate</h4>
+                <p>Upload your income certificate issued by authority.</p>
+            </div>
+        </div>
+        <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div class="doc-text">
+                <h4>Passport Photo</h4>
+                <p>Upload a recent passport-sized photograph.</p>
+            </div>
+        </div>
+        <button class="upload-btn">Upload</button>
+    </div>
+
+    <div class="doc-card">
+        <div class="doc-left">
+            <div class="doc-icon">📄</div>
+            <div class="doc-text">
+                <h4>Marriage Certificate</h4>
+                <p>Upload your married certificate.</p>
+            </div>
+        </div>
+        <button class="upload-btn">Upload</button>
+    </div>
+
+    <!-- FOOTER BUTTONS -->
+    <div class="footer-buttons">
+        <button class="btn btn-prev" onclick="location.href='3familydetails.html'">Previous</button>
+        <button class="btn btn-submit" onclick="location.href='reviewsubmit.html'">Submit Application</button>
+    </div>
+
+</div>
+
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

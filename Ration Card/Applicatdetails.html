@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 26px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+
+/* ================= PAGE WRAPPER ================= */
+.page-wrapper{
+    max-width:900px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+/* ================= STEPPER ================= */
+.stepper{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:50px;
+    position:relative;
+}
+
+.stepper::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    height:3px;
+    background:#D1D5DB;
+    z-index:0;
+}
+
+.step{
+    width:44px;
+    height:44px;
+    background:#373C7D;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:500;
+    z-index:1;
+}
+
+.step.inactive{
+    background:#3F4586;
+    opacity:0.9;
+}
+
+/* ================= FORM CARD ================= */
+.form-card{
+    background:transparent;
+}
+
+.form-card h2{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:25px;
+    color:#111827;
+}
+
+/* ================= FORM ================= */
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    font-size:14px;
+    font-weight:500;
+    margin-bottom:6px;
+    color:#111827;
+}
+
+input, select{
+    width:100%;
+    padding:12px 14px;
+    font-size:14px;
+    border-radius:6px;
+    border:1px solid #D1D5DB;
+    background:#F9FCFF;
+    outline:none;
+}
+
+input::placeholder{
+    color:#9CA3AF;
+}
+
+/* ================= BUTTON ================= */
+.btn-row{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:30px;
+}
+
+.next-btn{
+    background:#373C7D;
+    color:#fff;
+    border:none;
+    padding:8px 18px;
+    border-radius:6px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.next-btn:hover{
+    opacity:0.95;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:600px){
+    .stepper{
+        gap:20px;
+    }
+}
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+<div class="page-wrapper">
+
+    <!-- ===== STEPPER ===== -->
+    <div class="stepper">
+        <div class="step">1</div>
+        <div class="step inactive">2</div>
+        <div class="step inactive">3</div>
+        <div class="step inactive">4</div>
+    </div>
+
+    <!-- ===== FORM ===== -->
+    <div class="form-card">
+        <h2>Applicant Details</h2>
+
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+            <select>
+                <option value="">Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Date of Birth</label>
+            <input type="text" placeholder="DD/MM/YYYY">
+        </div>
+
+        <div class="form-group">
+            <label>Aadhaar Number</label>
+            <input type="text" placeholder="Enter your 12-digit Aadhaar number">
+        </div>
+
+        <div class="form-group">
+            <label>Mobile Number</label>
+            <input type="text" placeholder="Enter your 10-digit mobile number">
+        </div>
+
+        <div class="btn-row">
+            <button class="next-btn" onclick="location.href='2address.html'">Next</button>
+        </div>
+    </div>
+
+</div>
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

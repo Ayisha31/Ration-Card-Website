@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+
+.container{
+  max-width:1000px;
+  margin:auto;
+}
+
+h1{
+  font-size:28px;
+  margin-bottom:25px;
+}
+
+/* Section Title */
+.section-title{
+  font-weight:600;
+  margin:25px 0 10px;
+}
+
+/* Card Box */
+.card{
+  background:#f8fbfd;
+  border:1px solid #cfd8dc;
+  padding:15px 20px;
+  margin-bottom:12px;
+  border-radius:4px;
+}
+
+/* Two Column Layout */
+.row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:40px;
+}
+
+.field{
+  min-width:200px;
+}
+
+.label{
+  font-size:13px;
+  color:#3b6ea5;
+  margin-bottom:4px;
+}
+
+.value{
+  font-size:14px;
+}
+
+/* Checkbox Area */
+.confirm{
+  margin:20px 0;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+}
+
+/* Button */
+button{
+  background:#2d3e83;
+  color:#fff;
+  border:none;
+  padding:12px 30px;
+  border-radius:4px;
+  font-size:15px;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+      <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+<br><br>
+
+<div class="container">
+
+  <h1>Review & Submit</h1>
+
+  <!-- Applicant Details -->
+  <div class="section-title">Applicant Details</div>
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <div class="label">Full Name</div>
+        <div class="value">Sophia Clark</div>
+      </div>
+      <div class="field">
+        <div class="label">Date of Birth</div>
+        <div class="value">15/08/1985</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <div class="label">Gender</div>
+        <div class="value">Female</div>
+      </div>
+      <div class="field">
+        <div class="label">Marital Status</div>
+        <div class="value">Married</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Family Details -->
+  <div class="section-title">Family Details</div>
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <div class="label">Father's Name</div>
+        <div class="value">Robert Clark</div>
+      </div>
+      <div class="field">
+        <div class="label">Mother's Name</div>
+        <div class="value">Emily Clark</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="field">
+      <div class="label">Spouse's Name</div>
+      <div class="value">Ethan Carter</div>
+    </div>
+  </div>
+
+  <!-- Address Details -->
+  <div class="section-title">Address Details</div>
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <div class="label">Address Line 1</div>
+        <div class="value">123 Maple Street</div>
+      </div>
+      <div class="field">
+        <div class="label">Address Line 2</div>
+        <div class="value">Apt 4B</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="field">
+      <div class="label">City</div>
+      <div class="value">Springfield</div>
+    </div>
+  </div>
+
+  <!-- Contact Details -->
+  <div class="section-title">Contact Details</div>
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <div class="label">Mobile Number</div>
+        <div class="value">987-654-3210</div>
+      </div>
+      <div class="field">
+        <div class="label">Email Address</div>
+        <div class="value">sophia.clark@email.com</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation -->
+  <div class="confirm">
+    <input type="checkbox" />
+    <label>I confirm that all the information provided is accurate and complete to the best of my knowledge.</label>
+  </div>
+
+  <button onclick="location.href='acknowledge.html'">Submit Application</button>
+
+</div><br><br>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 26px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* ================= PAGE WRAPPER ================= */
+.page{
+    max-width:1100px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+/* ================= HEADER ================= */
+.page h1{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.page p.subtext{
+    font-size:14px;
+    color:#64748B;
+    margin-bottom:25px;
+}
+
+/* ================= SECTION ================= */
+.section{
+    background:#F9FAFB;
+    border-radius:6px;
+    padding:20px;
+    margin-bottom:25px;
+}
+
+/* ================= FAQ ================= */
+.section h2{
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.faq-item{
+    background:#FFFFFF;
+    border:1px solid #E5E7EB;
+    border-radius:6px;
+    padding:14px 16px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+    cursor:pointer;
+}
+
+.faq-item span{
+    font-size:14px;
+}
+
+.faq-item::after{
+    content:"⌄";
+    font-size:16px;
+    color:#6B7280;
+}
+
+/* ================= CONTACT INFO ================= */
+.contact-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#FFFFFF;
+    border:1px solid #E5E7EB;
+    border-radius:6px;
+    padding:14px 16px;
+    margin-bottom:12px;
+}
+
+.contact-left{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.icon{
+    width:32px;
+    height:32px;
+    background:#EEF2FF;
+    color:#373C7D;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:6px;
+    font-size:16px;
+}
+
+.contact-text h3{
+    font-size:14px;
+    font-weight:600;
+}
+
+.contact-text p{
+    font-size:12px;
+    color:#6B7280;
+    margin-top:2px;
+}
+
+.contact-right{
+    font-size:13px;
+    color:#111827;
+    text-align:right;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    .contact-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+    .contact-right{
+        text-align:left;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+      <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+
+<div class="page">
+
+    <h1>Help & Contact</h1>
+    <p class="subtext">Find answers to common questions or get in touch with our support team.</p>
+
+    <!-- FAQ SECTION -->
+    <div class="section">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <span>How do I apply for a ration card?</span>
+        </div>
+
+        <div class="faq-item">
+            <span>What documents are required for application?</span>
+        </div>
+
+        <div class="faq-item">
+            <span>How can I track my application status?</span>
+        </div>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div class="section">
+        <h2>Contact Information</h2>
+
+        <div class="contact-item">
+            <div class="contact-left">
+                <div class="icon">📞</div>
+                <div class="contact-text">
+                    <h3>Helpline Number</h3>
+                    <p>Available Monday to Friday, 9 AM to 6 PM</p>
+                </div>
+            </div>
+            <div class="contact-right">
+                +91-123-456-7890
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-left">
+                <div class="icon">✉️</div>
+                <div class="contact-text">
+                    <h3>Email Support</h3>
+                    <p>Response within 2 business days</p>
+                </div>
+            </div>
+            <div class="contact-right">
+                support@rationcard.gov.in
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-left">
+                <div class="icon">📍</div>
+                <div class="contact-text">
+                    <h3>Office Address</h3>
+                    <p>Visit during office hours</p>
+                </div>
+            </div>
+            <div class="contact-right">
+                Ration Card Department,<br>
+                Government Building,<br>
+                New Delhi, India
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

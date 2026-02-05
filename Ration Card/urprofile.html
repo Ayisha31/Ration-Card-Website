@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G-E-Portal Profile</title>
+
+<!-- Inter Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#E8EDF2;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffffff;
+    padding:16px 40px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.logo img{
+    height:80px;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.menu a{
+    text-decoration:none;
+    font-size:20px;
+    font-weight:500;
+    color:#373C7D;
+}
+
+.menu a:hover{
+    opacity:0.8;
+}
+
+.login-btn{
+    background:#373C7D;
+    color:#fff;
+    border:none;
+    padding:8px 20px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* ===== PROFILE FORM ===== */
+.container{
+    width:420px;
+    margin:60px auto;   /* 🔥 CENTER */
+    flex:1;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:28px;
+    font-weight:700;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:12px 14px;
+    margin-bottom:30px;
+    border-radius:6px;
+    border:1px solid #cfd8dc;
+    font-size:15px;
+    background:#f7fafc;
+    box-shadow:0 3px 6px rgba(0,0,0,0.1);
+    outline:none;
+}
+
+input:focus{
+    border-color:#6aa8e8;
+    box-shadow:0 0 6px rgba(106,168,232,0.5);
+}
+
+button{
+    float:right;
+    padding:10px 22px;
+    border-radius:6px;
+    border:1px solid #b0bec5;
+    background:#ffffff;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 3px 6px rgba(0,0,0,0.15);
+}
+
+button:hover{
+    background:#f0f4f8;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#373C7D;
+    padding:30px 20px;
+    text-align:center;
+    color:#ffffff;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    margin-bottom:12px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#ffffff;
+    font-size:18px;
+}
+
+.footer-links a:hover{
+    text-decoration:underline;
+}
+
+.footer-text{
+    font-size:16px;
+    opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+             
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+<div class="container">
+    <h1>Your Profile</h1>
+
+    <label>Full Name</label>
+    <input type="text" value="Priya Sharma">
+
+    <label>Email</label>
+    <input type="email">
+
+    <label>Phone Number</label>
+    <input type="text" value="9368587452">
+
+    <label>Aadhaar Number</label>
+    <input type="text" value="6363 6965 5623">
+
+    <button>Update Profile</button>
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+    <p class="footer-text">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+</body>
+</html>

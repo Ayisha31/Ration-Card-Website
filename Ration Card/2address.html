@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+/* Header */
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+
+/* ===== STEPPER ===== */
+.stepper{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    margin-bottom:50px;
+}
+
+.stepper::before{
+    content:'';
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    height:4px;
+    background:#E5E7EB;
+    transform:translateY(-50%);
+    z-index:1;
+}
+
+.stepper-progress{
+    position:absolute;
+    top:50%;
+    left:0;
+    height:4px;
+    width:35%;
+    background:#3F4586;
+    transform:translateY(-50%);
+    z-index:2;
+}
+
+.step{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#3F4586;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    z-index:3;
+}
+
+.step.inactive{
+    background:#E5E7EB;
+    color:#374151;
+}
+
+/* ===== FORM CARD ===== */
+.form-card{
+    background:#EEF3F8;
+    padding:20px;
+}
+
+.form-card h2{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+/* ===== FORM FIELDS ===== */
+.form-group{
+    margin-bottom:18px;
+}
+
+label{
+    display:block;
+    font-size:14px;
+    font-weight:500;
+    margin-bottom:6px;
+    color:#111827;
+}
+
+select,
+input,
+textarea{
+    width:100%;
+    padding:12px 14px;
+    border-radius:6px;
+    border:1px solid #CBD5E1;
+    background:#F9FCFF;
+    font-size:14px;
+    outline:none;
+}
+
+textarea{
+    min-height:90px;
+    resize:none;
+}
+
+/* ===== BUTTONS ===== */
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.btn{
+    padding:10px 28px;
+    border:none;
+    border-radius:6px;
+    font-size:14px;
+    font-weight:500;
+    cursor:pointer;
+}
+
+.btn-prev{
+    background:#E5E7EB;
+    color:#111827;
+}
+
+.btn-next{
+    background:#3F4586;
+    color:#fff;
+}
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+<div class="container">
+
+    <!-- STEPPER -->
+    <div class="stepper">
+        <div class="stepper-progress"></div>
+
+        <div class="step">1</div>
+        <div class="step">2</div>
+        <div class="step inactive">3</div>
+        <div class="step inactive">4</div>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-card">
+        <h2>Address Details</h2>
+
+        <div class="form-group">
+            <label>District</label>
+            <select>
+                <option>Select District</option>
+                <option>Chennai</option>
+                <option>Madurai</option>
+                  <option>Thoothukudi</option>
+                <option>Thirunelveli</option>
+                  <option>Madurai</option>
+                <option>Karoor</option>
+                  <option>Virudhunagar</option>
+              
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Taluk</label>
+            <select>
+                <option>Select Taluk</option>
+                <option>Masarpatti</option>
+                <option>Melakaranthai</option>
+                 <option>Kelakaranthgai</option>
+               
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Village / City</label>
+            <select>
+                <option>Select Village/City</option>
+                <option>Village 1</option>
+                <option>City 1</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Full Address</label>
+            <textarea placeholder="Enter full address"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Pincode</label>
+            <input type="text" placeholder="Enter Pincode">
+        </div>
+
+        <div class="buttons">
+            <button class="btn btn-prev" onclick="location.href='Applicatdetails.html'">Previous</button>
+            <button class="btn btn-next" onclick="location.href='3familydetails.html'">Next</button>
+        </div>
+    </div>
+
+</div>
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E-Portal Navbar</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+
+  
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #E8EDF2;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfbfb;
+    padding: 16px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .icon {
+    font-size: 22px;
+    color: #373C7D;
+}
+
+.logo .text {
+    font-size: 29px;
+    font-weight: 600;
+    color: #090f68;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 500;
+    color: #373C7D;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #373C7D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #373C7D;
+    padding: 30px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+  /* ================= HERO SECTION ================= */
+        .hero {
+            width: 100%;
+            height: 660px;
+            background-image: url("why.jpg"); /* your image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 20px;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Light overlay for clarity */
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.25); /* lighter = clearer */
+            border-radius: 8px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .hero-overlay h1 {
+            font-size: 38px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .hero-overlay p {
+            font-size: 19px;
+            margin-bottom: 25px;
+            max-width: 600px;
+        }
+
+        /* ================= BUTTONS ================= */
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .primary-btn {
+            background-color: #373C7D;
+            color: #ffffff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .primary-btn:hover {
+            opacity: 0.9;
+        }
+
+        .secondary-btn {
+            background-color: #ffffff;
+            color: #373C7D;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .secondary-btn:hover {
+            background-color: #f2f2f2;
+        }
+
+        /* ================= CONTENT ================= */
+        .content {
+            padding: 30px 40px;
+        }
+
+        .content h2 {
+            font-size: 30px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            margin-right: 20px;
+        }
+
+        .content p {
+            font-size: 18px;
+            line-height: 2.7;
+            margin-bottom: 25px;
+             font-weight: 200;
+
+        }
+
+        .center-btn {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            .hero {
+                height: 480px;
+                margin: 10px;
+            }
+
+            .hero-overlay h1 {
+                font-size: 26px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+      
+        
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+       
+    </div>
+
+    <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-overlay">
+        <h1>Ration Card Services Portal</h1>
+        <br><p>Apply, track, and manage your ration card online.</p>
+
+        <br> <div class="hero-buttons">
+            <button class="primary-btn" onclick="location.href='newUReg.html'">Apply for New Ration Card</button>
+            <button class="secondary-btn" onclick="location.href='track.html'">Check Application Status</button>
+        </div>
+    </div>
+</section>
+
+<!-- CONTENT SECTION -->
+ <br><section class="content">
+    <h2>Eligibility and Required Documents</h2>
+    <br> <p>
+        To be eligible for a ration card, applicants must be residents of the state and not possess any existing ration card.
+        Required documents typically include proof of residence (e.g., Aadhaar card, voter ID),
+        proof of identity (e.g., PAN card, passport), and a recent passport-sized photograph.
+        Specific requirements may vary, so please refer to the detailed guidelines for your region.
+    </p>
+
+     <br><h2>Contact Us</h2>
+    <br> <p>
+        For any queries or assistance, please contact our helpline at
+        <strong>1800-123-4567</strong> or email us at
+        <strong>support@rationcard.gov.in</strong>.
+    </p>
+
+    <br> <div class="center-btn">
+        <button class="primary-btn" onclick="location.href='newUReg.html'">Apply for New Ration Card</button>
+    </div>
+</section><br><br>
+
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <br><p class="footer-text">
+        © 2024  Ration  Card  Services .  All  rights  reserved.
+    </p><br>
+</footer>
+
+</body>
+</html>

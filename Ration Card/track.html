@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Track Application Status</title>
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* ===== BODY FIX (IMPORTANT) ===== */
+        body {
+            background-color: #E8EDF2;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #fcfbfb;
+            padding: 16px 40px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo img {
+            height: 80px;
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            color: #373C7D;
+        }
+
+        .login-btn {
+            background-color: #373C7D;
+            color: #ffffff;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* ===== CENTER AREA ===== */
+        .main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .track-card {
+            width: 100%;
+            max-width: 520px;
+            background: #EEF3F8;
+            padding: 40px 45px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .track-card h2 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #111827;
+        }
+
+        .form-group {
+            text-align: left;
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 6px;
+            color: #111827;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 6px;
+            border: 1px solid #D1D5DB;
+            font-size: 14px;
+            background: #F9FCFF;
+            outline: none;
+        }
+
+        input::placeholder {
+            color: #9CA3AF;
+        }
+
+        .status-btn {
+            margin-top: 10px;
+            background: #3F4586;
+            color: #ffffff;
+            border: none;
+            padding: 10px 28px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .help-text {
+            margin-top: 18px;
+            font-size: 12px;
+            color: #64748B;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: #373C7D;
+            padding: 30px 20px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 16px;
+        }
+
+        .footer-text {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .track-card {
+                padding: 30px 20px;
+            }
+            .menu {
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+            
+        <img src="portal.jpeg" height="80" onclick="location.href='home.html'" 
+         style="cursor:pointer;">
+    </div>
+     <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="login-btn" onclick="location.href='citizenlogin.html'">Login</button>
+    </nav>
+</header>
+
+
+<!-- CENTER CONTENT -->
+<main class="main">
+    <div class="track-card">
+        <h2>Track Your Application Status</h2>
+
+        <div class="form-group">
+            <label>Application Number</label>
+            <input type="text" placeholder="Enter your application number">
+        </div>
+
+        <div class="form-group">
+            <label>Registered Mobile Number</label>
+            <input type="text" placeholder="Enter your registered mobile number">
+        </div>
+
+        <button class="status-btn" onclick="location.href='editapplic.html'">View Status</button>
+
+        <div class="help-text">
+            For any queries, please contact our helpline at 1800-123-4567
+        </div>
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+    <p class="footer-text">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+</body>
+</html>
